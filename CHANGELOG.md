@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+### Fixed
+- libavoid: connectors whose first or last segments end on ports at the same height are no longer routed on top of each other. These segments are fixed during nudging (unless `nudgeOrthogonalSegmentsConnectedToShapes` is set), but the adjoining segments were ordered by position alone, so the fixed segments could overlap. Such segments are now constrained against each other and ordered so that the fixed segments head away from each other; if that order can't be nudged within the channel, the region is nudged in its order by position as before. Routes of some other diagrams change slightly, with fewer overlaps.
+
 ## [2.0.0] - 2026-12-03
 This release changes behaviour that existing code may rely on; see the items marked **Breaking**.
 

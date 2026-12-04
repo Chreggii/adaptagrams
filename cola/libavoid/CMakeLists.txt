@@ -182,6 +182,7 @@ if (BUILD_TESTING)
         mixedConnTypes
         orthogonal/hierarchical
         orthogonal/nudging
+        orthogonal/collinearFixedSegments
         checkpointReroute
         hasValidRoute
         determinism
